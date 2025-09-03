@@ -10,7 +10,7 @@ permissions: {}
 jobs:
   release:
     name: "Release"
-    runs-on: "ubuntu-latest"
+    runs-on: "puzl-ubuntu-latest"
     permissions:
       contents: write
     steps:
@@ -32,4 +32,5 @@ jobs:
       - name: "Upload the ZIP file to the release"
         uses: softprops/action-gh-release@v2
         with:
-          files: ${{ github.workspace }}/custom_components/flightradar24/flightradar24.zip
+          files: ${{ github.workspace 
+            }}/custom_components/flightradar24/flightradar24.zip

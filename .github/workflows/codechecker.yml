@@ -1,12 +1,8 @@
 name: Code Checker
-on:
-  pull_request:
-  push:
-    branches:
-      - main
+on: push
 jobs:
   ci:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Run flake8
